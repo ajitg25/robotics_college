@@ -1,0 +1,4 @@
+https://docs.google.com/document/d/1r0z2nYyYLXNwlLDzOK01YNn2gI36nvMlabtKamwC0Ek/edit?usp=drivesdk
+
+Check out from creating a ros package
+to making a script to run python file

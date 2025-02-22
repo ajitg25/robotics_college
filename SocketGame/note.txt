@@ -1,0 +1,8 @@
+1. Showing how to connect two computer using hostname
+2. To do so get hostname using socket.gethostname()
+3. Get IP address by >>> socket.gethostbyname(socket.gethostname())
+4. Ping the other PCs IP address
+5. Run the sample server client code
+
+
+'192.168.220.100'

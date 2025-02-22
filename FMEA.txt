@@ -1,0 +1,15 @@
+What is FMEA?
+it is a step by step approach for identifying all the possible
+ failures in design or manufacturing or product or service
+
+
+Failure modes
+ways or modes in which something might fail
+this mode can be actual or potential
+
+Effect Analysis
+
+
+
+
+QFD-quality function deployment

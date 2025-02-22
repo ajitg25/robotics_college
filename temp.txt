@@ -1,0 +1,27 @@
+. NTC thermistors are resistors with a negative temperature 
+coefficient, which means that the resistance decreases with 
+increasing temperature.
+
+
+Whenever a thermistor increases its resistance with an increase
+ in temperature, it is said to have a positive temperature 
+coefficient (PTC). If the thermistor decreases its resistance 
+with an increase in its temperature, it is said to have a negative
+ temperature coefficient (NTC).
+
+
+Non contact-Non-contact temperature measurement enables the 
+surface temperature of a body to be identified without physical 
+contact between 
+the measurement object and the temperature sensor. It is based 
+on the optical analysis of the infrared radiation emitted by the 
+measurement object. 
+This radiation is focused through a lens onto a detector which 
+translates it into an electrical signal. This can then be converted 
+to an output size
+ proportional to the object temperature by means of signal processing.
+
+
+
+The TMP36 is specified from −40°C to +125°C,
+ voltage range is 2.7 V to 5.5 V

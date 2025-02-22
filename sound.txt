@@ -1,0 +1,46 @@
+This Sound Detection Sensor Module consists of a Microphone, 
+resistors, capacitor,
+ potentiometer, comparator LM393 IC, Power, and status LED in
+ an integrated circuit.
+
+ 
+
+
+ 
+LM393 IC
+LM393 Comparator IC is used as a voltage comparator in this Sound 
+Detection Sensor Module. 
+Pin 2 of LM393 is connected to Preset
+ (10KΩ Pot) while pin 3 is connected to Microphone. The comparator 
+IC will compare the threshold 
+voltage set using the preset (pin2) and the Microphone pin (pin3).
+
+ 
+
+Microphone
+The microphone in the Sound sensor module detects the sound. This sound is fed into the LM393 IC.
+
+ 
+
+Preset (Trimmer pot)
+Using the onboard preset, you can adjust the threshold (sensitivity)
+ of the digital output.
+
+
+Pin1 : Digital Output Pin. Directly connected to digital pin of 
+Microcontroller​
+
+Pin2 : The Vcc pin powers the module, typically with +5V​
+
+Pin3 : Power Supply Ground​
+
+Pin4 : Analog Output Pin. Directly connected to an analog pin of 
+Microcontroller​
+
+The upper end of the common-mode voltage range is V+−1.5 V at 25°C,
+ but either or both inputs can go to 
+36 V without damage, 
+
+operating temp range 0˚C to +70˚C
+
+​

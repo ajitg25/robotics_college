@@ -1,0 +1,4 @@
+<launch>
+    <node name="turtlesim" pkg="turtlesim" type="turtlesim_node" respawn="true"/>
+    <node name="node_turtle_revolve" pkg="pkg_ros_basics" type="node_turtle_revolve.py" output="screen"/>
+</launch>
